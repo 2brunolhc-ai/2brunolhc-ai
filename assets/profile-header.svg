@@ -1,0 +1,32 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="0.55" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="line" x1="120" y1="40" x2="1080" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#020617" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="300" rx="28" fill="url(#bg)"/>
+  <path d="M88 232C204 118 323 92 445 154C570 218 662 215 770 132C884 45 1006 69 1118 160" stroke="url(#line)" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="1048" cy="72" r="68" fill="#38bdf8" opacity="0.12"/>
+  <circle cx="150" cy="238" r="90" fill="#34d399" opacity="0.10"/>
+  <g filter="url(#shadow)">
+    <rect x="88" y="62" width="1024" height="176" rx="24" fill="#020617" fill-opacity="0.48" stroke="#93c5fd" stroke-opacity="0.18"/>
+  </g>
+  <text x="120" y="122" fill="#e0f2fe" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3">PORTFOLIO GITHUB</text>
+  <text x="120" y="172" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800">Bruno Felipe</text>
+  <text x="120" y="212" fill="#bfdbfe" font-family="Segoe UI, Arial, sans-serif" font-size="24">Engenharia de Software | JavaScript | Node.js | React Native</text>
+  <g transform="translate(812 94)">
+    <rect width="236" height="110" rx="18" fill="#0f172a" fill-opacity="0.72" stroke="#22c55e" stroke-opacity="0.35"/>
+    <text x="22" y="38" fill="#86efac" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">EM TRANSICAO PARA TI</text>
+    <text x="22" y="72" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Estagio | Junior</text>
+    <text x="22" y="96" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="16">Projetos reais em foco</text>
+  </g>
+</svg>
